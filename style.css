@@ -1,0 +1,65 @@
+body {
+    font-family: Arial, sans-serif;
+    background: #fffaf3;
+    margin: 0;
+    padding: 20px;
+  }
+  
+  h1 {
+    text-align: center;
+    margin-bottom: 5px;
+  }
+  
+  .subtitle {
+    text-align: center;
+    color: #777;
+    margin-bottom: 20px;
+  }
+  
+  .menu {
+    max-width: 600px;
+    margin: auto;
+  }
+  
+  .item {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background: white;
+    padding: 12px;
+    margin-bottom: 12px;
+    border-radius: 10px;
+    box-shadow: 0 4px 10px rgba(0,0,0,0.08);
+  }
+  
+  .text h3 {
+    margin: 0;
+    font-size: 18px;
+  }
+  .text h4 {
+    display: inline-block;       /* makes it behave like a button */
+    background-color: #96037d;   /* deep purple button color */
+    color: #fff;                 /* white text for contrast */
+    font-size: 16px;
+    font-weight: 500;
+    padding: 4px 12px;           /* top/bottom, left/right padding */
+    border-radius: 12px;         /* rounded pill shape */
+    letter-spacing: 0.5px;
+    cursor: default;             /* pointer optional if not clickable */
+    transition: all 0.2s ease;  /* smooth hover effect */
+  }
+  
+  .text h4:hover {
+    background-color: #b843b0;   /* lighter purple on hover */
+    transform: translateY(-2px); /* subtle lift effect */
+  }
+  
+  
+  
+  .item img {
+    width: 90px;
+    height: 90px;
+    border-radius: 8px;
+    object-fit: cover;
+  }
+  
